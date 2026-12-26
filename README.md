@@ -1,4 +1,4 @@
-# Linux Kernel 5.10 (SuiKernel / KernelSU-Next) — TECNO POVA 5 Pro 5G (LH8n, MT6833)
+# Linux Kernel 5.10 (SuiKernel / KernelSU-Next) - TECNO POVA 5 Pro 5G (LH8n, MT6833)
 
 Kernel source for **TECNO POVA 5 Pro 5G** (`LH8n`, MediaTek `MT6833GP`, Android 12 vendor base), based on the 5.10 SuiKernel/ZoyaKernel lineage with **KernelSU-Next** and NetHunter-oriented fixes.
 
